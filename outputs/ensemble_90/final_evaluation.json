@@ -1,0 +1,108 @@
+{
+  "selected_candidate": "ensemble:resnet50+convnext_90_attempt",
+  "selection_split": "validation",
+  "validation_accuracy": 0.8585461689587426,
+  "validation_class_prior": [
+    0.3713163137435913,
+    0.2416502982378006,
+    0.22396856546401978,
+    0.07662082463502884,
+    0.08644400537014008
+  ],
+  "training_class_prior": [
+    0.20000000298023224,
+    0.20000000298023224,
+    0.20000000298023224,
+    0.20000000298023224,
+    0.20000000298023224
+  ],
+  "test_accuracy": 0.9042145593869731,
+  "correct": 236,
+  "test_samples": 261,
+  "required_correct_for_90_percent": 235,
+  "meets_90_percent": true,
+  "classification_report": {
+    "Eating": {
+      "precision": 0.989010989010989,
+      "recall": 0.9,
+      "f1-score": 0.9424083769633508,
+      "support": 100.0
+    },
+    "Walking": {
+      "precision": 0.8307692307692308,
+      "recall": 0.8709677419354839,
+      "f1-score": 0.8503937007874016,
+      "support": 62.0
+    },
+    "Resting": {
+      "precision": 0.875,
+      "recall": 0.875,
+      "f1-score": 0.875,
+      "support": 56.0
+    },
+    "Aggressive": {
+      "precision": 0.8076923076923077,
+      "recall": 1.0,
+      "f1-score": 0.8936170212765957,
+      "support": 21.0
+    },
+    "Attacking": {
+      "precision": 0.9565217391304348,
+      "recall": 1.0,
+      "f1-score": 0.9777777777777777,
+      "support": 22.0
+    },
+    "accuracy": 0.9042145593869731,
+    "macro avg": {
+      "precision": 0.8917988533205925,
+      "recall": 0.9291935483870969,
+      "f1-score": 0.9078393753610252,
+      "support": 261.0
+    },
+    "weighted avg": {
+      "precision": 0.9096314480122576,
+      "recall": 0.9042145593869731,
+      "f1-score": 0.9051429720424276,
+      "support": 261.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      90,
+      5,
+      1,
+      3,
+      1
+    ],
+    [
+      1,
+      54,
+      6,
+      1,
+      0
+    ],
+    [
+      0,
+      6,
+      49,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      21,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      22
+    ]
+  ],
+  "reported_baseline_correct": 232,
+  "correct_predictions_above_reported_baseline": 4
+}

@@ -1,0 +1,261 @@
+{
+  "model": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+  "test_images": 261,
+  "base_zero_shot": {
+    "correct": 186,
+    "accuracy": 0.7126436781609196,
+    "unknown_predictions": 0,
+    "macro_f1": 0.5676099780137046,
+    "weighted_f1": 0.6862039343298713,
+    "confusion_matrix_labels": [
+      "Eating",
+      "Walking",
+      "Resting",
+      "Aggressive",
+      "Attacking"
+    ],
+    "confusion_matrix_rows_actual": [
+      [
+        89,
+        8,
+        3,
+        0,
+        0
+      ],
+      [
+        12,
+        50,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        16,
+        37,
+        0,
+        0
+      ],
+      [
+        1,
+        9,
+        1,
+        10,
+        0
+      ],
+      [
+        3,
+        16,
+        1,
+        2,
+        0
+      ]
+    ],
+    "classification_report": {
+      "Eating": {
+        "precision": 0.8240740740740741,
+        "recall": 0.89,
+        "f1-score": 0.8557692307692307,
+        "support": 100.0
+      },
+      "Walking": {
+        "precision": 0.5050505050505051,
+        "recall": 0.8064516129032258,
+        "f1-score": 0.6211180124223602,
+        "support": 62.0
+      },
+      "Resting": {
+        "precision": 0.8809523809523809,
+        "recall": 0.6607142857142857,
+        "f1-score": 0.7551020408163265,
+        "support": 56.0
+      },
+      "Aggressive": {
+        "precision": 0.8333333333333334,
+        "recall": 0.47619047619047616,
+        "f1-score": 0.6060606060606061,
+        "support": 21.0
+      },
+      "Attacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 22.0
+      },
+      "accuracy": 0.7126436781609196,
+      "macro avg": {
+        "precision": 0.6086820586820587,
+        "recall": 0.5666712749615975,
+        "f1-score": 0.5676099780137046,
+        "support": 261.0
+      },
+      "weighted avg": {
+        "precision": 0.6917772875627282,
+        "recall": 0.7126436781609196,
+        "f1-score": 0.6862039343298713,
+        "support": 261.0
+      }
+    }
+  },
+  "fine_tuned_adapter": {
+    "correct": 0,
+    "accuracy": 0.0,
+    "unknown_predictions": 261,
+    "empty_raw_outputs": 261,
+    "macro_f1": 0.0,
+    "weighted_f1": 0.0,
+    "confusion_matrix_labels": [
+      "Eating",
+      "Walking",
+      "Resting",
+      "Aggressive",
+      "Attacking",
+      "UNKNOWN"
+    ],
+    "confusion_matrix_rows_actual": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        100
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        62
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        56
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        21
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        22
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "classification_report": {
+      "Eating": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 100.0
+      },
+      "Walking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 62.0
+      },
+      "Resting": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 56.0
+      },
+      "Aggressive": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 21.0
+      },
+      "Attacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 22.0
+      },
+      "UNKNOWN": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "accuracy": 0.0,
+      "macro avg": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 261.0
+      },
+      "weighted avg": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 261.0
+      }
+    }
+  },
+  "fine_tuning": {
+    "epochs_recorded": 5,
+    "best_epoch_metadata": {
+      "epoch": 1,
+      "train_loss": 0.9382530558428209,
+      "validation_sample_accuracy": 0.0,
+      "seconds": 446.194438457489
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.9382530558428209,
+        "validation_sample_accuracy": 0.0,
+        "seconds": 446.194438457489
+      },
+      {
+        "epoch": 2,
+        "train_loss": 8.944073628869651e-05,
+        "validation_sample_accuracy": 0.0,
+        "seconds": 435.401762008667
+      },
+      {
+        "epoch": 3,
+        "train_loss": 5.3608389237918195e-05,
+        "validation_sample_accuracy": 0.0,
+        "seconds": 467.5227997303009
+      },
+      {
+        "epoch": 4,
+        "train_loss": 3.63824549564395e-05,
+        "validation_sample_accuracy": 0.0,
+        "seconds": 434.6673243045807
+      },
+      {
+        "epoch": 5,
+        "train_loss": 2.6762793993893595e-05,
+        "validation_sample_accuracy": 0.0,
+        "seconds": 514.8340909481049
+      }
+    ],
+    "validation_images": 509,
+    "validation_accuracy": 0.0
+  },
+  "interpretation": "The base zero-shot checkpoint is the successful result in this run. The fine-tuned adapter is not performing: all held-out test predictions are UNKNOWN with empty raw outputs, despite near-zero recorded training loss. Do not report the adapter as a successful classifier."
+}

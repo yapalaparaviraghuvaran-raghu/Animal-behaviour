@@ -1,0 +1,8 @@
+{
+  "validation_standard": 0.8467583497053045,
+  "validation_flip_tta": 0.8506876227897839,
+  "selected_method": "flip_tta",
+  "test_accuracy": 0.8850574712643678,
+  "correct": 231,
+  "total": 261
+}

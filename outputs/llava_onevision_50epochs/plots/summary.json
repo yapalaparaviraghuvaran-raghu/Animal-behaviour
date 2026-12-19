@@ -1,0 +1,5 @@
+{
+  "epochs_recorded": 3,
+  "best_pilot_validation_accuracy": 0.8133333333333334,
+  "history_file": "outputs\\llava_onevision_50epochs\\history.jsonl"
+}

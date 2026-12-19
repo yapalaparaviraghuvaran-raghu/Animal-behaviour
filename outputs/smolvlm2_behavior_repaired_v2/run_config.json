@@ -1,0 +1,19 @@
+{
+  "model": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+  "classes": [
+    "Eating",
+    "Walking",
+    "Resting",
+    "Aggressive",
+    "Attacking"
+  ],
+  "epochs": 5,
+  "learning_rate": 5e-05,
+  "gradient_accumulation_steps": 4,
+  "seed": 42,
+  "train_count": 670,
+  "validation_count": 509,
+  "test_count": 261,
+  "image_processor_settings": "pretrained defaults unchanged",
+  "loss_targets": "class-label tokens only"
+}

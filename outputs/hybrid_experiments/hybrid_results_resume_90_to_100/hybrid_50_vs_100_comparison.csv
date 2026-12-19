@@ -1,0 +1,3 @@
+experiment,best_validation_accuracy,test_accuracy,test_loss
+Hybrid_best_within_50_epochs,-1.0,0.8582375478927203,0.44240718426573594
+Hybrid_best_within_100_epochs,0.8408644400785854,0.8582375478927203,0.44240718426573594

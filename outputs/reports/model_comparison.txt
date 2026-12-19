@@ -1,0 +1,27 @@
+# Animal Behavior Classification – Model Comparison
+
+**Dataset:**
+
+* Training images: 670
+* Validation images: 509
+* Test images: 261
+* Behavior classes: Eating, Walking, Resting, Aggressive, Attacking
+
+**Model 1: ResNet18 (Fine-tuned)**
+
+* Validation Accuracy: 80.55%
+* Test Accuracy: 81.61%
+
+**Model 2: MobileNetV2**
+
+* Validation Accuracy: 65.42%
+* Test Accuracy: 73.56%
+
+**Initial Model: ResNet18**
+
+* Validation Accuracy: 60.31%
+* Test Accuracy: 60.54%
+
+**Conclusion:**
+
+Fine-tuning ResNet18 improved its test accuracy from 60.54% to 81.61%. MobileNetV2 achieved 73.56% test accuracy in the initial experiment. Among the evaluated models, fine-tuned ResNet18 achieved the highest test accuracy. Resting and other behavior classes still require further evaluation and improvement to reach the target of above 85% accuracy.

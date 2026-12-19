@@ -1,0 +1,17 @@
+{
+  "model": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+  "best_epoch_by_validation_sample": 1,
+  "best_validation_sample_accuracy": 0.0,
+  "full_validation_accuracy": 0.0,
+  "test_accuracy": 0.0,
+  "test_correct": 0,
+  "test_total": 261,
+  "classes": [
+    "Eating",
+    "Walking",
+    "Resting",
+    "Aggressive",
+    "Attacking"
+  ],
+  "note": "Accuracy is exact label-match on generated answers. Validation during epochs uses a sample; final validation and test use all split images."
+}

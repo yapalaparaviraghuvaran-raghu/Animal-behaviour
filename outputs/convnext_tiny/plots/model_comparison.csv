@@ -1,0 +1,3 @@
+Model,Test accuracy (%)
+Original ConvNeXt-Tiny,88.89
+Fine-tuned v2,88.50574712643679

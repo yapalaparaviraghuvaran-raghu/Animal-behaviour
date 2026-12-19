@@ -1,0 +1,3 @@
+run,test_accuracy_percent,test_loss,note
+Original run,85.82,0.4424,Reported test result
+Weight-based continuation,85.82,0.4424,Reported test result; same metrics as original run

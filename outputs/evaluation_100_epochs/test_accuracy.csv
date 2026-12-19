@@ -1,0 +1,3 @@
+model,checkpoint,test_images,correct,test_accuracy_percent
+ResNet18,models\resnet18_animal_behavior_100_epochs.pth,261,192,73.56
+MobileNetV2,models\mobilenetv2_animal_behavior_100_epochs.pth,261,198,75.86

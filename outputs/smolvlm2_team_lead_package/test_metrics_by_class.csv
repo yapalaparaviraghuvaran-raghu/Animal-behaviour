@@ -1,0 +1,12 @@
+model,class,precision,recall,f1_score,support
+Base zero-shot,Eating,0.8240740740740741,0.89,0.8557692307692307,100
+Base zero-shot,Walking,0.5050505050505051,0.8064516129032258,0.6211180124223602,62
+Base zero-shot,Resting,0.8809523809523809,0.6607142857142857,0.7551020408163265,56
+Base zero-shot,Aggressive,0.8333333333333334,0.47619047619047616,0.6060606060606061,21
+Base zero-shot,Attacking,0.0,0.0,0.0,22
+Fine-tuned adapter,Eating,0.0,0.0,0.0,100
+Fine-tuned adapter,Walking,0.0,0.0,0.0,62
+Fine-tuned adapter,Resting,0.0,0.0,0.0,56
+Fine-tuned adapter,Aggressive,0.0,0.0,0.0,21
+Fine-tuned adapter,Attacking,0.0,0.0,0.0,22
+Fine-tuned adapter,UNKNOWN,0.0,0.0,0.0,0

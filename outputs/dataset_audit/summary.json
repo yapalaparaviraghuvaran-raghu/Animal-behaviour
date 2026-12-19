@@ -1,0 +1,2630 @@
+{
+  "dataset_root": "C:\\Users\\yapal\\OneDrive\\Desktop\\AnimalBehaviorProject\\processed_dataset",
+  "splits": {
+    "train": {
+      "csv_rows": 670,
+      "images_found": 670,
+      "class_counts": {
+        "Eating": 134,
+        "Walking": 134,
+        "Resting": 134,
+        "Aggressive": 134,
+        "Attacking": 134
+      }
+    },
+    "valid": {
+      "csv_rows": 509,
+      "images_found": 509,
+      "class_counts": {
+        "Eating": 189,
+        "Walking": 123,
+        "Resting": 114,
+        "Aggressive": 39,
+        "Attacking": 44
+      }
+    },
+    "test": {
+      "csv_rows": 261,
+      "images_found": 261,
+      "class_counts": {
+        "Eating": 100,
+        "Walking": 62,
+        "Resting": 56,
+        "Aggressive": 21,
+        "Attacking": 22
+      }
+    }
+  },
+  "total_images_readable": 1440,
+  "expected_classes": [
+    "Aggressive",
+    "Attacking",
+    "Eating",
+    "Resting",
+    "Walking"
+  ],
+  "observed_classes": [
+    "Aggressive",
+    "Attacking",
+    "Eating",
+    "Resting",
+    "Walking"
+  ],
+  "missing_expected_classes": [],
+  "unexpected_classes": [],
+  "image_dimensions_top": [
+    [
+      "640x640",
+      1440
+    ]
+  ],
+  "image_modes": {
+    "RGB": 1440
+  },
+  "image_formats": {
+    "JPEG": 1440
+  },
+  "problems_count": 0,
+  "problems": [],
+  "exact_duplicate_groups_cross_split": 0,
+  "exact_cross_split_examples": [],
+  "near_duplicate_cross_split_pairs_phash_le_4": 168,
+  "near_duplicate_examples": [
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0008_jpg.rf.e662fc33b6f0721fa1697bc2246fc22d.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0013_jpg.rf.fec3b87f4212023a0e9ccda8899ce2f7.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0020_jpg.rf.009955d68f849c090000d87355fac181.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0001_jpg.rf.a39696c68aa6435ad6d5e1f7e326abf8.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0020_jpg.rf.009955d68f849c090000d87355fac181.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0000_jpg.rf.fdf21967f5ba797ef9120248b66b378d.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0020_jpg.rf.009955d68f849c090000d87355fac181.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0024_jpg.rf.fbba04a3de689d4046803e38a2801c5d.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0005_jpg.rf.bfa82453eb61b2e3ced4ec43687aa19c.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0004_jpg.rf.8ea0341ae752af281313aba05fed55e4.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0005_jpg.rf.bfa82453eb61b2e3ced4ec43687aa19c.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0001_jpg.rf.a39696c68aa6435ad6d5e1f7e326abf8.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0005_jpg.rf.bfa82453eb61b2e3ced4ec43687aa19c.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0000_jpg.rf.fdf21967f5ba797ef9120248b66b378d.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0005_jpg.rf.bfa82453eb61b2e3ced4ec43687aa19c.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0007_jpg.rf.8637b9a89b2fe5beaa3fdde3b5ff8906.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0000_jpg.rf.7a3806138e9ba28c619c9221a8387090.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0001_jpg.rf.bdbf8b093bf4bc1699f2bc11f661fd39.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0007_jpg.rf.1dcc5ffe57dbf4d87e482552acad8e0b.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0012_jpg.rf.249da13737efd4599a91780f998ec156.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0007_jpg.rf.1dcc5ffe57dbf4d87e482552acad8e0b.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0002_jpg.rf.bcf13a55d3994c8804ea2937a54bd58a.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0007_jpg.rf.1dcc5ffe57dbf4d87e482552acad8e0b.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0001_jpg.rf.63160a06f93ab6a23857eddf7a2f7639.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0007_jpg.rf.1dcc5ffe57dbf4d87e482552acad8e0b.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0010_jpg.rf.3e40f2dd1b11f79e2aea5cc6a09af344.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0007_jpg.rf.1dcc5ffe57dbf4d87e482552acad8e0b.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0006_jpg.rf.fdb6d9cd42960ccd00b38358ee9d9756.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0014_jpg.rf.506b8f46d5f38038645d342fc5b1347d.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0004_jpg.rf.0111aab9d9b3be1ee19e66cb454b2000.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0014_jpg.rf.506b8f46d5f38038645d342fc5b1347d.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0023_jpg.rf.46aeae8eb23ec3a6919bf127c2a99edc.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0000_jpg.rf.6406f1ab51649e238bcce77adecaa077.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0001_jpg.rf.5397c28fa0587c37dc42373eab2bc352.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0012_jpg.rf.5d74a51ae7090483cfbf8ab2c16fea1b.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0005_jpg.rf.7c105ef090e0713cee4fb219eacedf66.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0012_jpg.rf.5d74a51ae7090483cfbf8ab2c16fea1b.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0001_jpg.rf.660485ed8bd24f3546c9ccdc52a649fd.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0018_jpg.rf.d6cfe2644faca911623664e753b6e256.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0012_jpg.rf.5d5aee2a4959fe4df1712d37729abcf5.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0018_jpg.rf.d6cfe2644faca911623664e753b6e256.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0017_jpg.rf.b13987e6c10ec1ef1ee4f40ceb7e6941.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0018_jpg.rf.d6cfe2644faca911623664e753b6e256.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0014_jpg.rf.2621a5d1065c4bc2b7e3b8f751ad6739.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0010_jpg.rf.b1288587d7712cee9aebcc271d6323a0.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0012_jpg.rf.5d5aee2a4959fe4df1712d37729abcf5.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0010_jpg.rf.b1288587d7712cee9aebcc271d6323a0.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0017_jpg.rf.b13987e6c10ec1ef1ee4f40ceb7e6941.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0010_jpg.rf.b1288587d7712cee9aebcc271d6323a0.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0014_jpg.rf.2621a5d1065c4bc2b7e3b8f751ad6739.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0000_jpg.rf.0509d55e38d2a640e3b645e1479bb457.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0003_jpg.rf.bcb8ef53594cb9f3f0f6f64081ebbf3f.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0000_jpg.rf.0509d55e38d2a640e3b645e1479bb457.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0002_jpg.rf.acabdc5eb4f6a8d4e62585df4515b33b.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0010_jpg.rf.b1898270932a940dc0ab4933aa5ebd0e.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0009_jpg.rf.1edca93722b179bf179aab631d7e0c0f.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0013_jpg.rf.98d6de600cc58aeb13d27a5e0025ebfc.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0001_jpg.rf.a39696c68aa6435ad6d5e1f7e326abf8.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0013_jpg.rf.98d6de600cc58aeb13d27a5e0025ebfc.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0010_jpg.rf.2c92f58d814ebef2b4943b9394809191.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0013_jpg.rf.98d6de600cc58aeb13d27a5e0025ebfc.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0009_jpg.rf.401ce019fe355790cfa73c270d790962.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0013_jpg.rf.98d6de600cc58aeb13d27a5e0025ebfc.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0007_jpg.rf.8637b9a89b2fe5beaa3fdde3b5ff8906.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0008_jpg.rf.179875349ae3690711076c2a40900326.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0012_jpg.rf.249da13737efd4599a91780f998ec156.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0008_jpg.rf.179875349ae3690711076c2a40900326.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0002_jpg.rf.bcf13a55d3994c8804ea2937a54bd58a.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0008_jpg.rf.179875349ae3690711076c2a40900326.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0001_jpg.rf.63160a06f93ab6a23857eddf7a2f7639.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0008_jpg.rf.179875349ae3690711076c2a40900326.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0010_jpg.rf.3e40f2dd1b11f79e2aea5cc6a09af344.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0008_jpg.rf.179875349ae3690711076c2a40900326.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0006_jpg.rf.fdb6d9cd42960ccd00b38358ee9d9756.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0011_jpg.rf.1c52405a2112f71792b36bb3bdefda23.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0012_jpg.rf.fe5831f4fd8c2f84808209d2780d572d.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0015_jpg.rf.f4d05a7e4e9452c55a15f3b220ac8765.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0014_jpg.rf.2621a5d1065c4bc2b7e3b8f751ad6739.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0015_jpg.rf.f4d05a7e4e9452c55a15f3b220ac8765.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0013_jpg.rf.fec3b87f4212023a0e9ccda8899ce2f7.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0020_jpg.rf.13030e70f2573e700d5178739cba1db4.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0018_jpg.rf.e77865ff3b40be8e749f8f6d93fed21a.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0020_jpg.rf.13030e70f2573e700d5178739cba1db4.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0022_jpg.rf.430aaeb3fc3095662eb63192eb6177f8.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0011_jpg.rf.356c94359acb1cad9cd620f02aba0302.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0001_jpg.rf.a39696c68aa6435ad6d5e1f7e326abf8.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0011_jpg.rf.356c94359acb1cad9cd620f02aba0302.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0010_jpg.rf.2c92f58d814ebef2b4943b9394809191.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0011_jpg.rf.356c94359acb1cad9cd620f02aba0302.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0009_jpg.rf.401ce019fe355790cfa73c270d790962.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0011_jpg.rf.356c94359acb1cad9cd620f02aba0302.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0007_jpg.rf.8637b9a89b2fe5beaa3fdde3b5ff8906.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0018_jpg.rf.088bc41cf425bb9c83e2fb142526b844.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0004_jpg.rf.0111aab9d9b3be1ee19e66cb454b2000.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0018_jpg.rf.088bc41cf425bb9c83e2fb142526b844.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0016_jpg.rf.8e24c08dbf3fd1cee044ab45ff65d041.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0018_jpg.rf.088bc41cf425bb9c83e2fb142526b844.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0023_jpg.rf.46aeae8eb23ec3a6919bf127c2a99edc.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "18-288-Hippopotamuseating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0001_jpg.rf.f84121e70eee04c53168075d6a7192f6.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "18-288-Hippopotamuseating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0005_jpg.rf.d3886c7122a36fd9e9b4707dc9eeb4fa.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0010_jpg.rf.026ea0647404959aa2805c4bbdadda06.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0009_jpg.rf.783bd1a5d4e9e62eb020734f7e5accce.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0010_jpg.rf.026ea0647404959aa2805c4bbdadda06.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0007_jpg.rf.e987df3adb80919c7f9d5c716962f1f1.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0010_jpg.rf.026ea0647404959aa2805c4bbdadda06.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0006_jpg.rf.7800c2e829c2838f5c8014be85f8bc69.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0010_jpg.rf.026ea0647404959aa2805c4bbdadda06.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0004_jpg.rf.5625011e1a9ab1ad78b9f2c16d89bfb9.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0006_jpg.rf.806e0adefcb3b463d50f2c8e9d3c685d.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0016_jpg.rf.8e24c08dbf3fd1cee044ab45ff65d041.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0006_jpg.rf.806e0adefcb3b463d50f2c8e9d3c685d.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0010_jpg.rf.660d8bfd13e0fa0fbff250f2e4d4f884.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0006_jpg.rf.806e0adefcb3b463d50f2c8e9d3c685d.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0023_jpg.rf.46aeae8eb23ec3a6919bf127c2a99edc.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0014_jpg.rf.64ff4b5ec480d435839cc52ac9d9b869.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0004_jpg.rf.8ea0341ae752af281313aba05fed55e4.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0014_jpg.rf.64ff4b5ec480d435839cc52ac9d9b869.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0001_jpg.rf.a39696c68aa6435ad6d5e1f7e326abf8.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0014_jpg.rf.64ff4b5ec480d435839cc52ac9d9b869.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0010_jpg.rf.2c92f58d814ebef2b4943b9394809191.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0014_jpg.rf.64ff4b5ec480d435839cc52ac9d9b869.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0009_jpg.rf.401ce019fe355790cfa73c270d790962.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0014_jpg.rf.64ff4b5ec480d435839cc52ac9d9b869.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0007_jpg.rf.8637b9a89b2fe5beaa3fdde3b5ff8906.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "18-288-Hippopotamuseating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0000_jpg.rf.9f666751e057bfc0b1090899b8a85206.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "18-288-Hippopotamuseating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0005_jpg.rf.d3886c7122a36fd9e9b4707dc9eeb4fa.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "19-451-Rhino-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0003_jpg.rf.adfb369e6bca58dc5c3a316b6c960c54.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "19-451-Rhino-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0002_jpg.rf.a7c0b6aaa3371593baa0ca2a213e41c4.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "19-451-Rhino-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0003_jpg.rf.adfb369e6bca58dc5c3a316b6c960c54.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-451-Rhino-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0004_jpg.rf.c1eca8c46560ccceb28bca8c70d28fc4.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "19-559-Antelope-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0015_jpg.rf.3736b3503c38efa3773e87890118f21a.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-559-Antelope-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0014_jpg.rf.e59aadff0da0ef99d3c9095c558e184f.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0004_jpg.rf.bedbdfc53885b4d75369100dbab11fe4.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0006_jpg.rf.a656f220f84e06c0f3647be0d29a86df.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0004_jpg.rf.bedbdfc53885b4d75369100dbab11fe4.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0012_jpg.rf.fe5831f4fd8c2f84808209d2780d572d.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0006_jpg.rf.e73aecd2bfe35e16b1deb7d6426c75e1.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0007_jpg.rf.7be06d5fbebf1b0ae66e7bb3d3867351.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0006_jpg.rf.e73aecd2bfe35e16b1deb7d6426c75e1.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0009_jpg.rf.7961654b81dff5083e3d64d3f85ce98a.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0021_jpg.rf.cde707ac53fb0730d52bc3af001f6cd7.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0009_jpg.rf.e6ba4dcc30e01e5c1ce157cda256a5d1.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0021_jpg.rf.cde707ac53fb0730d52bc3af001f6cd7.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0020_jpg.rf.6c4037bf4766793cd77f4e2e717a21c2.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-0004_jpg.rf.9657c544573ce26f3fa72db8a7fbb9b2.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-0002_jpg.rf.09d5b414149d13fa8d120e35a5114dbe.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0012_jpg.rf.844ff64b82602a302d7ee09dcb00a4b3.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0010_jpg.rf.660d8bfd13e0fa0fbff250f2e4d4f884.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0001_jpg.rf.6d5e902e0671c23861ff92bb69e3ae5f.jpg",
+      "a_label": "Eating",
+      "b_split": "valid",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0002_jpg.rf.01f9460ff82a1032c6e6b0d6b06be478.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "15-304-Elephant-Near-Fence-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0010_jpg.rf.42c857e85a178efa6fd71cbf0db49311.jpg",
+      "a_label": "Walking",
+      "b_split": "test",
+      "b_filename": "15-304-Elephant-Near-Fence-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0006_jpg.rf.86e3659d7ed3da31588ad0ba2545100e.jpg",
+      "b_label": "Walking",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "15-304-Elephant-Near-Fence-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0010_jpg.rf.42c857e85a178efa6fd71cbf0db49311.jpg",
+      "a_label": "Walking",
+      "b_split": "test",
+      "b_filename": "15-304-Elephant-Near-Fence-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0008_jpg.rf.9b82ad13e51ac33e5b44341b0d2fea0f.jpg",
+      "b_label": "Walking",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-0001_jpg.rf.5e0542993edea97759120ccf8129c43a.jpg",
+      "a_label": "Walking",
+      "b_split": "test",
+      "b_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-0004_jpg.rf.dfe41a04d2ca1b74a8b50ffc2a7b8418.jpg",
+      "b_label": "Resting",
+      "same_label": false
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "Zebras-Tail-4K-Stock-Video-Download-Video-Clip-Now-4K-Resolution-Abstract-Animal-iStock_mp4-0001_jpg.rf.6466a3dc11f28a3e7c5bf16c699a57f6.jpg",
+      "a_label": "Walking",
+      "b_split": "valid",
+      "b_filename": "Zebras-Tail-4K-Stock-Video-Download-Video-Clip-Now-4K-Resolution-Abstract-Animal-iStock_mp4-0000_jpg.rf.5513a35e80627a4b507d10e5ca112b0e.jpg",
+      "b_label": "Walking",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0001_jpg.rf.9683ba67b125bd9dbc5301b2fe2e314f.jpg",
+      "a_label": "Walking",
+      "b_split": "valid",
+      "b_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0000_jpg.rf.e89b533c866bae648bf4c21e517498e0.jpg",
+      "b_label": "Walking",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "10-029-Zebra-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0000_jpg.rf.1df5793a8fd22f6ce32b8b93a1e94147.jpg",
+      "a_label": "Walking",
+      "b_split": "valid",
+      "b_filename": "10-029-Zebra-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0001_jpg.rf.3a300abbdfedf53516d6b340dd523c84.jpg",
+      "b_label": "Walking",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "15-304-Elephant-Near-Fence-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-0005_jpg.rf.b61837e877daccc7bacc709f532b0a7f.jpg",
+      "a_label": "Walking",
+      "b_split": "test",
+      "b_filename": "15-304-Elephant-Near-Fence-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-0008_jpg.rf.a0543d1e87c7064f898f85d6353453e7.jpg",
+      "b_label": "Walking",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "27-605-Warthog-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0006_jpg.rf.c184d7917052bcfc93ba6f599202377b.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "27-605-Warthog-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0005_jpg.rf.ac62c62c6df97551b628cf80b6ddd132.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0007_jpg.rf.487677d48f29ed6ceb0a49d43bad12e8.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0008_jpg.rf.87ef14577dcbf45eaa15d22305296023.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0005_jpg.rf.49bfd74757700554204225b3a98df3b5.jpg",
+      "a_label": "Resting",
+      "b_split": "test",
+      "b_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0004_jpg.rf.a5a80481e33c4c6bafb21f9238518b32.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_8_mp4-0005_jpg.rf.566ff7a76312a81e16358feb09399c3c.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_8_mp4-0002_jpg.rf.956a3d0d4ef2dbfa35eb646da9a5f7c6.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_8_mp4-0005_jpg.rf.566ff7a76312a81e16358feb09399c3c.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_8_mp4-0003_jpg.rf.c617e6e601b389a255d5964531e6ff8a.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_8_mp4-0005_jpg.rf.566ff7a76312a81e16358feb09399c3c.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_8_mp4-0006_jpg.rf.c9b4e2cd7b4da61abe512941ae686592.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "Feeding-Of-Crocodiles-Lying-On-The-Ground-Near-The-Green-Marshy-River-In-Zoo-Thailand-Asia-4K-Stock-Video-Download-Video-Clip-Now-iStock_3_mp4-0007_jpg.rf.5d53a933d5e628ccafd69fa620fa5e02.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "Feeding-Of-Crocodiles-Lying-On-The-Ground-Near-The-Green-Marshy-River-In-Zoo-Thailand-Asia-4K-Stock-Video-Download-Video-Clip-Now-iStock_3_mp4-0005_jpg.rf.e70c2584ee85b7bc7d23b26272ceb954.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "27-605-Warthog-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0002_jpg.rf.078e2356f0a5c342dc87e25589294647.jpg",
+      "a_label": "Resting",
+      "b_split": "test",
+      "b_filename": "27-605-Warthog-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0011_jpg.rf.4505987101901a224cf4e5eb7fdcb4db.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0001_jpg.rf.ca7f74428354eae4eab524189e0df23d.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0002_jpg.rf.689311754a880ebe8fffb18aa22d2975.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "Feeding-Of-Crocodiles-Lying-On-The-Ground-Near-The-Green-Marshy-River-In-Zoo-Thailand-Asia-4K-Stock-Video-Download-Video-Clip-Now-iStock_2_mp4-0004_jpg.rf.9b756c7566690f33b1e03862d89152ed.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "Feeding-Of-Crocodiles-Lying-On-The-Ground-Near-The-Green-Marshy-River-In-Zoo-Thailand-Asia-4K-Stock-Video-Download-Video-Clip-Now-iStock_2_mp4-0003_jpg.rf.1011f6fd00118cd8f4ffd2073b545528.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0012_jpg.rf.fdb1481798fea1c55eeefab4d59c410c.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0013_jpg.rf.85017fd4840f548bbc09a84f1951c549.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0000_jpg.rf.a26658903a650e8f4cb26c9ecff15a4a.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0002_jpg.rf.689311754a880ebe8fffb18aa22d2975.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0006_jpg.rf.20d6b30f822f2c7757fd809cdb0e53d5.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0008_jpg.rf.87ef14577dcbf45eaa15d22305296023.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "4-929-Monkey-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0005_jpg.rf.d68db66b15c7bc73ecb24360408bbfdd.jpg",
+      "a_label": "Resting",
+      "b_split": "test",
+      "b_filename": "4-929-Monkey-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0002_jpg.rf.e13df4e2dd13416705b7b0c350c3d959.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0001_jpg.rf.f2ad63d99213128050285eb8adea7645.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0002_jpg.rf.e92e349ed28637a73d6d013e0435c7c3.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0001_jpg.rf.f2ad63d99213128050285eb8adea7645.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0003_jpg.rf.7a11dcc0494ec6c810ac222c8f62f22f.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0020_jpg.rf.a6953d29ab5a503114cd7e2e25a60f5f.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0019_jpg.rf.2be2da1109dda6cd41b113f42148f8f4.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0004_jpg.rf.77ecd10d189cab7bc8f7dd8702f48214.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0005_jpg.rf.4aabb6b5a890a39e02dd5ea28bce9b72.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0004_jpg.rf.9482144bd29d418686ef52caa36a5724.jpg",
+      "a_label": "Resting",
+      "b_split": "test",
+      "b_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0003_jpg.rf.c1ade60da2662619b5bd6057cd372494.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0006_jpg.rf.6d17795fea0878915cc743ae83348509.jpg",
+      "a_label": "Resting",
+      "b_split": "test",
+      "b_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0003_jpg.rf.c1ade60da2662619b5bd6057cd372494.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0000_jpg.rf.8619e1401b01db416fb9cf020b6e0dfd.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0001_jpg.rf.4922300db3ebf473a12010edc99efe91.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0006_jpg.rf.0c0d3e8e32451c4f3ce80000b8ca591c.jpg",
+      "a_label": "Resting",
+      "b_split": "valid",
+      "b_filename": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0005_jpg.rf.4aabb6b5a890a39e02dd5ea28bce9b72.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "istockphoto-586390198-612x612_jpg.rf.fbf87f70eeead3e20dd46086fac24ef4.jpg",
+      "a_label": "Aggressive",
+      "b_split": "test",
+      "b_filename": "download-18-_jpeg.rf.95b9ad0f27105cbfa844d69344a02595.jpg",
+      "b_label": "Aggressive",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "download-42-_jpeg.rf.addf6b57e2347bc1efc31b0fa03a9652.jpg",
+      "a_label": "Aggressive",
+      "b_split": "valid",
+      "b_filename": "download-37-_jpeg.rf.586bf03e1128bd01770f53c6a7ca3dba.jpg",
+      "b_label": "Aggressive",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "train",
+      "a_filename": "download-51-_jpeg.rf.318e26a34088438b3c976a01a997ce32.jpg",
+      "a_label": "Aggressive",
+      "b_split": "valid",
+      "b_filename": "download-37-_jpeg.rf.586bf03e1128bd01770f53c6a7ca3dba.jpg",
+      "b_label": "Aggressive",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "Orangutan-grabs-zoo-visitor-who-jumped-guardrail-_-USA-TODAY-Shorts_mp4-0010_jpg.rf.35d2267f78094834f62c746aa4ae0255.jpg",
+      "a_label": "Attacking",
+      "b_split": "valid",
+      "b_filename": "Orangutan-grabs-zoo-visitor-who-jumped-guardrail-_-USA-TODAY-Shorts_mp4-0003_jpg.rf.48266e2cc3e9472ac1c382dad221d83f.jpg",
+      "b_label": "Attacking",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "vlcsnap-2025-03-28-11h34m32s475_png.rf.dc42c687a2a655caf4d6937acefdc831.jpg",
+      "a_label": "Attacking",
+      "b_split": "valid",
+      "b_filename": "vlcsnap-2025-03-28-11h34m33s020_png.rf.b1dedc373cbe81656e3ab5ccc17551f5.jpg",
+      "b_label": "Attacking",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "vlcsnap-2025-03-28-11h48m45s162_png.rf.8c6e6c9d6b574e648998eb6294939274.jpg",
+      "a_label": "Attacking",
+      "b_split": "valid",
+      "b_filename": "vlcsnap-2025-03-28-11h48m44s865_png.rf.2d4da477ce5a41ffc1945a9b14e603d8.jpg",
+      "b_label": "Attacking",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "train",
+      "a_filename": "vlcsnap-2025-03-28-11h48m44s805_png.rf.ee9c9eb1bf6c471dfe7f5b10cb11fb74.jpg",
+      "a_label": "Attacking",
+      "b_split": "valid",
+      "b_filename": "vlcsnap-2025-03-28-11h48m44s865_png.rf.2d4da477ce5a41ffc1945a9b14e603d8.jpg",
+      "b_label": "Attacking",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "vlcsnap-2025-03-28-11h40m22s899_png.rf.bde82a5d5bd0fb1ec505163dfdb26798.jpg",
+      "a_label": "Attacking",
+      "b_split": "valid",
+      "b_filename": "vlcsnap-2025-03-28-11h40m23s251_png.rf.c07878890639ddeef8b25101c2974ea7.jpg",
+      "b_label": "Attacking",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "Orangutan-grabs-zoo-visitor-who-jumped-guardrail-_-USA-TODAY-Shorts_mp4-0036_jpg.rf.4011b8d0933f507a464761b54e1351ad.jpg",
+      "a_label": "Attacking",
+      "b_split": "valid",
+      "b_filename": "Orangutan-grabs-zoo-visitor-who-jumped-guardrail-_-USA-TODAY-Shorts_mp4-0035_jpg.rf.1d19408a878081410cf9b421d4287a24.jpg",
+      "b_label": "Attacking",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "vlcsnap-2025-03-28-11h48m06s923_png.rf.2b0e3fef176ec2fe4befa237b270c72e.jpg",
+      "a_label": "Attacking",
+      "b_split": "valid",
+      "b_filename": "vlcsnap-2025-03-28-11h48m06s135_png.rf.719c75330ccdb0040d1b97cc0f58b82e.jpg",
+      "b_label": "Attacking",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "train",
+      "a_filename": "vlcsnap-2025-03-28-11h48m44s531_png.rf.05b50977c193cb45384f2ddcc3a2b3cf.jpg",
+      "a_label": "Attacking",
+      "b_split": "valid",
+      "b_filename": "vlcsnap-2025-03-28-11h48m44s231_png.rf.3707085f8d8c60645524706a8140a1ca.jpg",
+      "b_label": "Attacking",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0012_jpg.rf.5d5aee2a4959fe4df1712d37729abcf5.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0014_jpg.rf.2621a5d1065c4bc2b7e3b8f751ad6739.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0012_jpg.rf.5d5aee2a4959fe4df1712d37729abcf5.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0013_jpg.rf.fec3b87f4212023a0e9ccda8899ce2f7.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "4-932-Monkey-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0002_jpg.rf.c8689bb88b00ddc01b4182409a907d36.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "4-932-Monkey-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0008_jpg.rf.e022392e699cb1b75102da41d44986a5.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "19-559-Antelope-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0012_jpg.rf.8bba94539d50ddbcd94960fa9b24d65b.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-559-Antelope-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0011_jpg.rf.aa9fd7fc365ea0314d7570ceb8f70422.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "valid",
+      "a_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0003_jpg.rf.bcb8ef53594cb9f3f0f6f64081ebbf3f.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0002_jpg.rf.acabdc5eb4f6a8d4e62585df4515b33b.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-0018_jpg.rf.f70575fb4c38791340d0596d6ddc708a.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-0015_jpg.rf.6b7acddadabec99a84e977356e48bbae.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0012_jpg.rf.249da13737efd4599a91780f998ec156.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0001_jpg.rf.63160a06f93ab6a23857eddf7a2f7639.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "valid",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0012_jpg.rf.249da13737efd4599a91780f998ec156.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0010_jpg.rf.3e40f2dd1b11f79e2aea5cc6a09af344.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0012_jpg.rf.249da13737efd4599a91780f998ec156.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0006_jpg.rf.fdb6d9cd42960ccd00b38358ee9d9756.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0002_jpg.rf.01f9460ff82a1032c6e6b0d6b06be478.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0006_jpg.rf.7800c2e829c2838f5c8014be85f8bc69.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0002_jpg.rf.01f9460ff82a1032c6e6b0d6b06be478.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0004_jpg.rf.5625011e1a9ab1ad78b9f2c16d89bfb9.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0004_jpg.rf.8ea0341ae752af281313aba05fed55e4.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0007_jpg.rf.8637b9a89b2fe5beaa3fdde3b5ff8906.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0017_jpg.rf.b13987e6c10ec1ef1ee4f40ceb7e6941.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0014_jpg.rf.2621a5d1065c4bc2b7e3b8f751ad6739.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0001_jpg.rf.a39696c68aa6435ad6d5e1f7e326abf8.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0007_jpg.rf.8637b9a89b2fe5beaa3fdde3b5ff8906.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0010_jpg.rf.2c92f58d814ebef2b4943b9394809191.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0007_jpg.rf.8637b9a89b2fe5beaa3fdde3b5ff8906.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0011_jpg.rf.e860643d81ed4c106a7dd2d527872097.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0001_jpg.rf.63160a06f93ab6a23857eddf7a2f7639.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0011_jpg.rf.e860643d81ed4c106a7dd2d527872097.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0010_jpg.rf.3e40f2dd1b11f79e2aea5cc6a09af344.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0011_jpg.rf.e860643d81ed4c106a7dd2d527872097.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0006_jpg.rf.fdb6d9cd42960ccd00b38358ee9d9756.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0009_jpg.rf.783bd1a5d4e9e62eb020734f7e5accce.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0006_jpg.rf.7800c2e829c2838f5c8014be85f8bc69.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "14-535-Hyena-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0001_jpg.rf.f75a81423455367f7856e1197ecb0108.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "14-535-Hyena-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0002_jpg.rf.99b8a4ddf7d13ccb86c9ddbf085ce72f.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0009_jpg.rf.401ce019fe355790cfa73c270d790962.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0007_jpg.rf.8637b9a89b2fe5beaa3fdde3b5ff8906.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0007_jpg.rf.e987df3adb80919c7f9d5c716962f1f1.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0006_jpg.rf.7800c2e829c2838f5c8014be85f8bc69.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0007_jpg.rf.e987df3adb80919c7f9d5c716962f1f1.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0004_jpg.rf.5625011e1a9ab1ad78b9f2c16d89bfb9.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0002_jpg.rf.bcf13a55d3994c8804ea2937a54bd58a.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0001_jpg.rf.63160a06f93ab6a23857eddf7a2f7639.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0002_jpg.rf.bcf13a55d3994c8804ea2937a54bd58a.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0010_jpg.rf.3e40f2dd1b11f79e2aea5cc6a09af344.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "valid",
+      "a_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0002_jpg.rf.bcf13a55d3994c8804ea2937a54bd58a.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0006_jpg.rf.fdb6d9cd42960ccd00b38358ee9d9756.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "valid",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0009_jpg.rf.e6ba4dcc30e01e5c1ce157cda256a5d1.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0020_jpg.rf.6c4037bf4766793cd77f4e2e717a21c2.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0009_jpg.rf.e6ba4dcc30e01e5c1ce157cda256a5d1.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0017_jpg.rf.003abf18d3d9213260ce900198286774.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0004_jpg.rf.0111aab9d9b3be1ee19e66cb454b2000.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0008_jpg.rf.5a0e58a64a1b094da1d872d1ea095ad8.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0025_jpg.rf.a1d0f8dc4d787ec3e2bc63df01342214.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0024_jpg.rf.9db261ea1e8dab54caa3c7589fe66aa4.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "19-451-Rhino-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0002_jpg.rf.a7c0b6aaa3371593baa0ca2a213e41c4.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "19-451-Rhino-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0004_jpg.rf.c1eca8c46560ccceb28bca8c70d28fc4.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0009_jpg.rf.7961654b81dff5083e3d64d3f85ce98a.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0005_jpg.rf.4deb74e6295b593b65d47521a879f42c.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0016_jpg.rf.8e24c08dbf3fd1cee044ab45ff65d041.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0008_jpg.rf.5a0e58a64a1b094da1d872d1ea095ad8.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0001_jpg.rf.660485ed8bd24f3546c9ccdc52a649fd.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-0002_jpg.rf.586b6ea50603a7f52d973620f3ab9f42.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0006_jpg.rf.f4706e1fcfc6877b0c8f730deddf4e8e.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0011_jpg.rf.bafa1cd35b5a8f75de8bda155a76663f.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0032_jpg.rf.a0f17d8a6a4e3c70113134335a6b7a2b.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0017_jpg.rf.003abf18d3d9213260ce900198286774.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0009_jpg.rf.c681514db103507187875db0f1858e0a.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0008_jpg.rf.2d87e9a531e3d310e17595bdcba3eb79.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-0014_jpg.rf.b78f0350f82d7cda8f9e22c9c2ce6ab2.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-0013_jpg.rf.b3670620561b6c9ecef7a5ed03123e5f.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "valid",
+      "a_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0010_jpg.rf.5d782f516651734a6ec700d9c92c995e.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0011_jpg.rf.bafa1cd35b5a8f75de8bda155a76663f.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0000_jpg.rf.fdf21967f5ba797ef9120248b66b378d.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-0007_jpg.rf.8637b9a89b2fe5beaa3fdde3b5ff8906.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0018_jpg.rf.e77865ff3b40be8e749f8f6d93fed21a.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0022_jpg.rf.430aaeb3fc3095662eb63192eb6177f8.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0002_jpg.rf.369d28f0bd4d8f7fa73137818322e520.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0003_jpg.rf.b8f27a1ad7dec56591f857491cd9c1c9.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0007_jpg.rf.7c5780a76b324a34b5dbde05a8be1520.jpg",
+      "a_label": "Eating",
+      "b_split": "test",
+      "b_filename": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0008_jpg.rf.2d87e9a531e3d310e17595bdcba3eb79.jpg",
+      "b_label": "Eating",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0004_jpg.rf.9e0fd834bfc02cb90bbbd371ba763715.jpg",
+      "a_label": "Walking",
+      "b_split": "test",
+      "b_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0003_jpg.rf.350372f9da133fc96a35c930fe5d6efd.jpg",
+      "b_label": "Walking",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "valid",
+      "a_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0004_jpg.rf.9e0fd834bfc02cb90bbbd371ba763715.jpg",
+      "a_label": "Walking",
+      "b_split": "test",
+      "b_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0005_jpg.rf.c2b89ee7f2c1852be6946e3340a952e1.jpg",
+      "b_label": "Walking",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0004_jpg.rf.9e0fd834bfc02cb90bbbd371ba763715.jpg",
+      "a_label": "Walking",
+      "b_split": "test",
+      "b_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0001_jpg.rf.9cac41e25872db40b835cc449404368e.jpg",
+      "b_label": "Walking",
+      "same_label": true
+    },
+    {
+      "distance": 2,
+      "a_split": "valid",
+      "a_filename": "15-304-Elephant-Near-Fence-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-0018_jpg.rf.5fc7c8a45ce2695abd27b17aeb720e4d.jpg",
+      "a_label": "Walking",
+      "b_split": "test",
+      "b_filename": "15-304-Elephant-Near-Fence-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-0019_jpg.rf.bbcdc9c6fca426825a2065b98dac5094.jpg",
+      "b_label": "Walking",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0009_jpg.rf.7c84097c6151765eb880b398092f9f21.jpg",
+      "a_label": "Walking",
+      "b_split": "test",
+      "b_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0003_jpg.rf.350372f9da133fc96a35c930fe5d6efd.jpg",
+      "b_label": "Walking",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0009_jpg.rf.7c84097c6151765eb880b398092f9f21.jpg",
+      "a_label": "Walking",
+      "b_split": "test",
+      "b_filename": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-0005_jpg.rf.c2b89ee7f2c1852be6946e3340a952e1.jpg",
+      "b_label": "Walking",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0002_jpg.rf.689311754a880ebe8fffb18aa22d2975.jpg",
+      "a_label": "Resting",
+      "b_split": "test",
+      "b_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-0003_jpg.rf.c1ade60da2662619b5bd6057cd372494.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0003_jpg.rf.d2347416bb5d72bcb2672d90b73fc4f0.jpg",
+      "a_label": "Resting",
+      "b_split": "test",
+      "b_filename": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-0004_jpg.rf.a5a80481e33c4c6bafb21f9238518b32.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 4,
+      "a_split": "valid",
+      "a_filename": "27-605-Warthog-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0005_jpg.rf.ac62c62c6df97551b628cf80b6ddd132.jpg",
+      "a_label": "Resting",
+      "b_split": "test",
+      "b_filename": "27-605-Warthog-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-0011_jpg.rf.4505987101901a224cf4e5eb7fdcb4db.jpg",
+      "b_label": "Resting",
+      "same_label": true
+    },
+    {
+      "distance": 0,
+      "a_split": "valid",
+      "a_filename": "vlcsnap-2025-03-28-11h32m23s605_png.rf.12a754fa16fb93d79b418aa528d0995b.jpg",
+      "a_label": "Attacking",
+      "b_split": "test",
+      "b_filename": "vlcsnap-2025-03-28-11h32m38s172_png.rf.f04bb6313ac725704cb31b44792c3da9.jpg",
+      "b_label": "Attacking",
+      "same_label": true
+    }
+  ],
+  "likely_video_groups_in_multiple_splits": 115,
+  "shared_video_group_examples": [
+    {
+      "group_guess": "14-535-Hyena-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "14-787-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "group_guess": "4-932-Monkey-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-559-Antelope-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "18-288-Hippopotamuseating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "10-029-Zebra-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "4-932-Monkey-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_8_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-451-Rhino-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-FRAME",
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "group_guess": "27-605-Warthog-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "4-932-Monkey-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-559-Antelope-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-451-Rhino-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "18-288-Hippopotamuseating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-559-Antelope-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "Feeding-Of-Crocodiles-Lying-On-The-Ground-Near-The-Green-Marshy-River-In-Zoo-Thailand-Asia-4K-Stock-Video-Download-Video-Clip-Now-iStock_2_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-559-Antelope-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "4-932-Monkey-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "4-929-Monkey-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-451-Rhino-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "7-084-Zebra-Interacting-With-Zookeeper-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "group_guess": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "4-929-Monkey-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "16-002-Antelope-Eating-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-456-Rhno-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "7-084-Zebra-Interacting-With-Zookeeper-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "21-609-Elephant-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "7-084-Zebra-Interacting-With-Zookeeper-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-559-Antelope-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "17-227-Elephant-Eating-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "18-339-Girafe-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "14-787-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "14-787-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "4-932-Monkey-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "group_guess": "7-084-Zebra-Interacting-With-Zookeeper-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-451-Rhino-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "10-029-Zebra-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "16-002-Antelope-Eating-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "17-227-Elephant-Eating-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "group_guess": "Zebras-Tail-4K-Stock-Video-Download-Video-Clip-Now-4K-Resolution-Abstract-Animal-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "15-304-Elephant-Near-Fence-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-556-Antelope-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "10-029-Zebra-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-559-Antelope-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "15-304-Elephant-Near-Fence-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "Zebras-Tail-4K-Stock-Video-Download-Video-Clip-Now-4K-Resolution-Abstract-Animal-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-556-Antelope-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "24-029-Warthog-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "10-029-Zebra-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "15-304-Elephant-Near-Fence-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "9-893-Girafe-Interacting-With-Zookeeper-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-FRAME",
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "group_guess": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "27-605-Warthog-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "14-535-Hyena-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_8_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "Feeding-Of-Crocodiles-Lying-On-The-Ground-Near-The-Green-Marshy-River-In-Zoo-Thailand-Asia-4K-Stock-Video-Download-Video-Clip-Now-iStock_3_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_7_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "16-436-Crocodile-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "14-211-Hyenalaying-Near-Fence-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "Feeding-Of-Crocodiles-Lying-On-The-Ground-Near-The-Green-Marshy-River-In-Zoo-Thailand-Asia-4K-Stock-Video-Download-Video-Clip-Now-iStock_4_mp4-FRAME",
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "group_guess": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "4-929-Monkey-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-451-Rhino-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "27-605-Warthog-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "15-110-Hyena-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "Feeding-Of-Crocodiles-Lying-On-The-Ground-Near-The-Green-Marshy-River-In-Zoo-Thailand-Asia-4K-Stock-Video-Download-Video-Clip-Now-iStock_5_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "Dangerous-Cheetah-Attack-on-My-Face-Nouman-Hassan-_mp4-FRAME",
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "group_guess": "Lion-Attack-on-Man-Nouman-Hassan-_mp4-FRAME",
+      "splits": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "group_guess": "14-534-Hyena-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "Episode-664-Simba-attack-on-my-hand-_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "Orangutan-grabs-zoo-visitor-who-jumped-guardrail-_-USA-TODAY-Shorts_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "-tiger-animals-funny-lion-k9trainer-comedy-cleverk9-k9-zoo-shorts_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "3-Lions-Bring-Down-Buffalo_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "Episode-411-lion-king-Simba-attack-my-friend-future-_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "Lion-attack-the-neck-of-the-kid-lion-lionhub-shorts_mp4-FRAME",
+      "splits": [
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "Pandas-MAUL-zookeeper-in-front-of-terrified-onlookers_mp4-FRAME",
+      "splits": [
+        "test",
+        "train",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "14-535-Hyena-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-FRAME",
+      "splits": [
+        "test",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-FRAME",
+      "splits": [
+        "test",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "Close-Up-Of-A-Tiger-Eating-4K-Stock-Video-Download-Video-Clip-Now-4K-Resolution-Animal-Animal-Wildlife-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "4-932-Monkey-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_5_mp4-FRAME",
+      "splits": [
+        "test",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "14-792-Tiger-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "14-535-Hyena-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_mp4-FRAME",
+      "splits": [
+        "test",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "16-002-Antelope-Eating-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_4_mp4-FRAME",
+      "splits": [
+        "test",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "13-883-Zebra-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_6_mp4-FRAME",
+      "splits": [
+        "test",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "16-002-Antelope-Eating-In-Zoo-Stock-Videos-and-Royalty-Free-Footage-iStock_3_mp4-FRAME",
+      "splits": [
+        "test",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "15-501-Girafe-In-Zoo-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_2_mp4-FRAME",
+      "splits": [
+        "test",
+        "valid"
+      ]
+    },
+    {
+      "group_guess": "19-451-Rhino-Eating-In-A-Cage-Stock-Videos-and-Royalty-Free-Footage-iStock_9_mp4-FRAME",
+      "splits": [
+        "test",
+        "valid"
+      ]
+    }
+  ],
+  "important_note": "pHash and filename-based video-group matches are candidates for review, not proof of leakage. Confirm source videos/frames before changing splits."
+}

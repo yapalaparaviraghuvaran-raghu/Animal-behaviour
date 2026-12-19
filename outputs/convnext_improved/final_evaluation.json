@@ -1,0 +1,96 @@
+{
+  "test_accuracy": 0.8773946360153256,
+  "correct": 229,
+  "test_samples": 261,
+  "best_validation_accuracy": 0.8526522593320236,
+  "best_epoch": 6,
+  "classification_report": {
+    "Eating": {
+      "precision": 0.9278350515463918,
+      "recall": 0.9,
+      "f1-score": 0.9137055837563451,
+      "support": 100.0
+    },
+    "Walking": {
+      "precision": 0.8305084745762712,
+      "recall": 0.7903225806451613,
+      "f1-score": 0.8099173553719008,
+      "support": 62.0
+    },
+    "Resting": {
+      "precision": 0.8392857142857143,
+      "recall": 0.8392857142857143,
+      "f1-score": 0.8392857142857143,
+      "support": 56.0
+    },
+    "Aggressive": {
+      "precision": 0.84,
+      "recall": 1.0,
+      "f1-score": 0.9130434782608695,
+      "support": 21.0
+    },
+    "Attacking": {
+      "precision": 0.9166666666666666,
+      "recall": 1.0,
+      "f1-score": 0.9565217391304348,
+      "support": 22.0
+    },
+    "accuracy": 0.8773946360153256,
+    "macro avg": {
+      "precision": 0.8708591814150088,
+      "recall": 0.9059216589861752,
+      "f1-score": 0.886494774161053,
+      "support": 261.0
+    },
+    "weighted avg": {
+      "precision": 0.8777076522798262,
+      "recall": 0.8773946360153256,
+      "f1-score": 0.8766391789771655,
+      "support": 261.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      90,
+      4,
+      2,
+      3,
+      1
+    ],
+    [
+      4,
+      49,
+      7,
+      1,
+      1
+    ],
+    [
+      3,
+      6,
+      47,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      21,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      22
+    ]
+  ],
+  "classes": [
+    "Eating",
+    "Walking",
+    "Resting",
+    "Aggressive",
+    "Attacking"
+  ]
+}

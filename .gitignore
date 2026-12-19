@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+dataset/archives/*.zip
+outputs/convnext_90_attempt/best_model.pth
+outputs/convnext_improved/baseline_model.pth
+outputs/convnext_improved/best_model.pth
+outputs/convnext_tiny/best_model.pth
+outputs/convnext_tiny_finetune_v2/best_model.pth

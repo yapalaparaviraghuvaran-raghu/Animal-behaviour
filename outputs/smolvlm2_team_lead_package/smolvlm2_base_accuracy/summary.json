@@ -1,0 +1,9 @@
+{
+  "model": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+  "evaluated_images": 261,
+  "correct": 186,
+  "accuracy_percent": 71.26436781609195,
+  "unknown_predictions": 0,
+  "elapsed_minutes": 2.922159473101298,
+  "note": "Base model zero-shot classification; no training performed."
+}
